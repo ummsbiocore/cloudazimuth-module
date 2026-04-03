@@ -28,7 +28,7 @@ input:
 output:
  path "${name}_annotated.rds"  ,emit:g_1_rdsFile00 
 
-container "quay.io/viascientific/cloud-azimuth:1.0.0"
+container "quay.io/ummsbiocore/cloud-azimuth:1.0.0"
 
 script:
 	
